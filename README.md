@@ -56,3 +56,16 @@ Developed at **Capital University of Science and Technology (CUST), Islamabad**.
 ---
 
 **The adventure begins with curiosity. The treasure is earned through logic!**
+
+---
+
+## 📸 Gameplay Screenshots
+
+### Level 1 – Mystery Forest
+![Level 1](level_1.cpp.jpeg)
+
+### Level 2
+![Level 2](level_2.cpp.jpeg)
+
+### Level 3
+![Level 3](level_3.cpp.jpeg)
